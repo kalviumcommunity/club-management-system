@@ -142,8 +142,16 @@ project-root/
 * Certificate handling
 * Deployed and demo-ready application
 
----
+## Environment-Aware Builds
 
-## License
+The project is designed to support multiple environments to ensure safe and reliable deployments.
 
-This project is intended for educational and learning purposes.
+The following environments are used:
+
+.env.development  
+.env.staging  
+.env.production  
+
+Each environment contains its own configuration such as API
+
+
