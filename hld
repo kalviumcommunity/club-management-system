@@ -1,0 +1,34 @@
++----------------------+
+|      User Browser    |
+| (Admin / Member UI)  |
++----------+-----------+
+           |
+           v
++----------------------+
+|   Next.js Frontend   |
+|   (App Router)       |
++----------+-----------+
+           |
+           v
++----------------------+
+|  API Routes (Node)   |
+|  JWT + RBAC Logic    |
++----------+-----------+
+           |
+           v
++----------------------+
+|    Prisma ORM        |
++----------+-----------+
+           |
+           v
++----------------------+
+| PostgreSQL Database  |
+| (Users, Clubs, etc.) |
++----------------------+
+
+
+graph TD
+    A[User Browser] --> B[Next.js Frontend]
+    B --> C[API Routes<br/>JWT + RBAC]
+    C --> D[Prisma ORM]
+    D --> E[PostgreSQL Database]
